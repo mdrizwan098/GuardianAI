@@ -1,0 +1,24 @@
+{
+  "name": "guardian-ai-platform",
+  "version": "1.0.0",
+  "description": "AI-Powered Autonomous Home Safety, Health Monitoring & Emergency Response System",
+  "scripts": {
+    "start": "cd backend && node src/index.js",
+    "dev:backend": "cd backend && node --watch src/index.js",
+    "dev:frontend": "cd frontend && npm run dev",
+    "build": "cd frontend && npm run build"
+  },
+  "keywords": [
+    "home-safety",
+    "ai-emergency-response",
+    "computer-vision",
+    "fall-detection",
+    "acoustic-classifier",
+    "webrtc",
+    "multilingual-triage",
+    "erss-112"
+  ],
+  "author": "GuardianAI Core Team",
+  "license": "MIT"
+}
+

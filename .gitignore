@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+*/node_modules/
+
+# Environment variables
+.env
+backend/.env
+frontend/.env
+
+# Build outputs
+frontend/dist/
+dist/
+
+# Runtime local data store
+backend/src/data/store.json
+
+# OS & Logs
+.DS_Store
+*.log
+npm-debug.log*
